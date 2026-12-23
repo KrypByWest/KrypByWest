@@ -1,27 +1,21 @@
 <div align="center">
 
-# K R Y P B Y W E S T
+<img src="assets/banner.svg" alt="KrypByWest — Independent Developer" width="100%" />
 
-### INDEPENDENT DEVELOPER · REVERSE ENGINEERING
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=E63946&center=true&vCenter=true&width=500&lines=Reverse+Engineering;Game+Development;AI-Assisted+Engineering;Beyond+Hardware+Limits)
+![Animated tagline](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=E63946&center=true&vCenter=true&width=500&lines=Reverse+Engineering;Game+Development;AI-Assisted+Engineering;Beyond+Hardware+Limits)
 
 </div>
 
----
+## About me
 
-## About Me
+I'm Dilan, also known as **KrypByWest**, an independent developer from Mexico exploring game development, reverse engineering, AI-assisted engineering and software preservation.
 
-I'm Dilan, an independent developer from Mexico.
+I build experimental projects, document technical discoveries and share research that others can build upon.
 
-Focused on reverse engineering, native game development,
-artificial intelligence, software experimentation and
-pushing hardware beyond its original limits.
-
-## Technologies & Tools
+## Technologies & tools
 
 ![C](https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=white)
-![CPP](https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
@@ -30,37 +24,30 @@ pushing hardware beyond its original limits.
 ![OpenCode](https://img.shields.io/badge/OpenCode-111111?style=for-the-badge)
 ![Codex](https://img.shields.io/badge/Codex-111111?style=for-the-badge)
 
-## Featured Project
+## Featured projects
 
-### War of the Monsters — Reverse Engineering
+| Project | Focus | Status |
+| --- | --- | --- |
+| **[War of the Monsters — Reverse Engineering](https://github.com/KrypByWest/War-of-the-Monsters-Reverse-Engineering)** | PS2 research and native PS Vita development | Public research · contributions welcome |
 
-Open community research focused on the original PS2 game
-and native PS Vita development.
+The WOTM research release contains **5,381 catalogued functions**, **270 public files** and **217 technical research extracts**, based on **53.64 GB of historical data analyzed**. The native port is unfinished; the public release is a research archive, not a playable game release.
 
-- 5,381 catalogued functions
-- 270 public research files
-- 53.64 GB of historical data analyzed
-- 217 technical research extracts
-- Open community contributions
+[Explore the research](https://github.com/KrypByWest/War-of-the-Monsters-Reverse-Engineering) · [Research release](https://github.com/KrypByWest/War-of-the-Monsters-Reverse-Engineering/releases/tag/v0.1.0-research) · [Discussions](https://github.com/KrypByWest/War-of-the-Monsters-Reverse-Engineering/discussions)
 
-[Explore the repository](https://github.com/KrypByWest/War-of-the-Monsters-Reverse-Engineering)
+## Research interests
 
-## Research Interests
+Reverse engineering · Game engine reconstruction · Graphics optimization · Artificial intelligence · Homebrew · Software preservation
 
-- Reverse engineering
-- Game engine reconstruction
-- Artificial intelligence
-- Graphics optimization
-- Homebrew development
-- Software preservation
-
-## GitHub Statistics
+## GitHub activity
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KrypByWest&show_icons=true&theme=dark&hide_border=true&icon_color=E63946&title_color=E63946)
+<img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=KrypByWest&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;icon_color=E63946&amp;title_color=E63946" />
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KrypByWest&bg_color=0d1117&color=ffffff&line=e63946&point=ffffff&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KrypByWest/KrypByWest/output/snake-dark.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/KrypByWest/KrypByWest/output/snake.svg" width="100%" />
+</picture>
 
 </div>
 
